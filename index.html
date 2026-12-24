@@ -1,1 +1,188 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f5f0">
+  <title>NextChapter — Meet Your Becoming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#">
+        <span class="brand-mark">N</span>
+        <span>nextchapter<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="profile-mini">
+        <div class="avatar">Y</div>
+        <div>
+          <strong>Your space</strong>
+          <span>A story still unfolding</span>
+        </div>
+      </div>
+
+      <p class="nav-label">YOUR SPACE</p>
+      <nav>
+        <button class="nav-link active" data-view="home">⌂ <span>Home</span></button>
+        <button class="nav-link" data-view="conversation">✧ <span>Future self</span></button>
+        <button class="nav-link" data-view="reflections">☼ <span>Reflections</span></button>
+        <button class="nav-link" data-view="memories">♡ <span>My memories</span></button>
+      </nav>
+
+      <div class="sidebar-note">
+        <span>✦ A gentle reminder</span>
+        <p>You don't have to become everything today. Just take the next step.</p>
+      </div>
+
+      <div class="sidebar-bottom">Made for the person you're becoming. ♡</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <span class="breadcrumb">YOUR PERSONAL SPACE / <b id="page-label">HOME</b></span>
+        <span class="today-label" id="today"></span>
+      </header>
+
+      <section class="view active" id="home">
+        <div class="welcome">
+          <div>
+            <span class="eyebrow">A NEW PAGE, A NEW POSSIBILITY</span>
+            <h1>You're not behind.<br>You're <em>becoming.</em></h1>
+            <p class="welcome-copy">Welcome to a space where your future isn't something to fear. It's something you can build, one little step at a time.</p>
+          </div>
+          <div class="welcome-art">
+            <div class="sun-circle"></div>
+            <span class="art-star star-one">✳</span>
+            <span class="art-star star-two">✧</span>
+            <span class="art-flower">✿</span>
+            <span class="art-caption">your next chapter<br>starts here</span>
+          </div>
+        </div>
+
+        <div class="message-card">
+          <div class="message-top">
+            <span>✧ A NOTE FROM YOUR FUTURE SELF</span>
+            <span class="message-date">JUST FOR TODAY</span>
+          </div>
+          <p class="future-message">"I know you have days when you question whether you're doing enough. I need you to know that the small things you're doing today matter more than you realise. Please don't give up on us."</p>
+          <span class="signature">With love, the person you're becoming ♡</span>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">YOUR JOURNEY</span>
+            <h2>Where would you like to begin?</h2>
+          </div>
+        </div>
+
+        <div class="action-grid">
+          <button class="action-card conversation-card" data-go="conversation">
+            <span class="card-icon">✧</span>
+            <span class="card-tag">A LITTLE CONVERSATION</span>
+            <strong>Talk to your<br>future self</strong>
+            <span class="card-description">A space to be honest, curious and understood.</span>
+            <span class="card-arrow">↗</span>
+          </button>
+          <button class="action-card reflection-card" data-go="reflections">
+            <span class="card-icon">☼</span>
+            <span class="card-tag">PAUSE & NOTICE</span>
+            <strong>Reflect on<br>yourself</strong>
+            <span class="card-description">Understand where you are and where you want to go.</span>
+            <span class="card-arrow">↗</span>
+          </button>
+          <button class="action-card memory-card" data-go="memories">
+            <span class="card-icon">♡</span>
+            <span class="card-tag">YOUR STORY</span>
+            <strong>Keep your<br>little memories</strong>
+            <span class="card-description">Save the moments and promises that matter.</span>
+            <span class="card-arrow">↗</span>
+          </button>
+        </div>
+
+        <div class="bottom-quote">
+          <span>✦</span>
+          "You are allowed to be both a masterpiece and a work in progress."
+        </div>
+      </section>
+
+      <section class="view" id="conversation">
+        <div class="page-intro">
+          <span class="eyebrow">A LETTER TO YOUR FUTURE</span>
+          <h1>Let's talk, <em>shall we?</em></h1>
+          <p>This isn't about having all the answers. It's about discovering them together.</p>
+        </div>
+        <div class="chat-window">
+          <div class="chat-header">
+            <div class="chat-avatar">✧</div>
+            <div><strong>Your future self</strong><span>Always a work in progress · Here with you</span></div>
+            <span class="online-dot"></span>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <div class="chat-bubble received">Hey, you. ♡ I'm glad you came here. Tell me what's on your mind. You don't need to pretend everything is okay.</div>
+          </div>
+          <div class="suggestions">
+            <button class="suggestion">I'm feeling lost</button>
+            <button class="suggestion">Help me find direction</button>
+            <button class="suggestion">I need some encouragement</button>
+          </div>
+          <form id="chat-form" class="chat-input">
+            <input id="chat-input" type="text" placeholder="Tell me what's on your mind..." autocomplete="off">
+            <button type="submit" aria-label="Send message">↗</button>
+          </form>
+          <p class="chat-disclaimer">A gentle space for reflection, not a replacement for professional support.</p>
+        </div>
+      </section>
+
+      <section class="view" id="reflections">
+        <div class="page-intro">
+          <span class="eyebrow">GET TO KNOW YOURSELF</span>
+          <h1>A moment to <em>reflect.</em></h1>
+          <p>Sometimes the most important conversation is the one you have with yourself.</p>
+        </div>
+        <div class="reflection-box">
+          <span class="eyebrow">TODAY'S REFLECTION</span>
+          <h2>What is one thing you wish your future self would thank you for?</h2>
+          <textarea id="reflection-input" placeholder="Take your time. There's no perfect answer..."></textarea>
+          <button class="primary-button" id="save-reflection">Save this reflection ↗</button>
+          <p id="reflection-status" class="status-text"></p>
+        </div>
+        <div class="saved-section">
+          <h2>Your reflections</h2>
+          <div id="reflection-list"><p class="empty-state">Your thoughts will find a home here.</p></div>
+        </div>
+      </section>
+
+      <section class="view" id="memories">
+        <div class="page-intro">
+          <span class="eyebrow">THE LITTLE THINGS MATTER</span>
+          <h1>Your story, <em>your memories.</em></h1>
+          <p>Keep the promises, moments and dreams you don't want to forget.</p>
+        </div>
+        <div class="memory-box">
+          <h2>Save a little piece of your story ♡</h2>
+          <input id="memory-title" type="text" placeholder="Give this memory a title...">
+          <textarea id="memory-content" placeholder="What do you want to remember?"></textarea>
+          <button class="primary-button" id="save-memory">Keep this memory ↗</button>
+          <p id="memory-status" class="status-text"></p>
+        </div>
+        <div class="saved-section">
+          <h2>Little pieces of you</h2>
+          <div id="memory-list"><p class="empty-state">Your saved memories will appear here.</p></div>
+        </div>
+      </section>
+
+      <footer class="main-footer">NEXTCHAPTER © 2026 <span>GROW AT YOUR OWN PACE. ♡</span></footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
